@@ -1,24 +1,28 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta name="google-site-verification" content="iujRSpoMuVvYDwX9qb6ltJLf36_3VVV2gTtQCYWwE6g" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-<!-- SEO UTAMA -->
+
+  <!-- SEO Utama -->
   <title>Diki Dwi Nugroho - Frontend Developer & Owner Dutamihijab</title>
-  <meta name="description" content="Diki Dwi Nugroho adalah Frontend Developer dan Owner Dutamihijab. Lulusan SMK Otomotif yang fokus bikin website HTML, CSS, JavaScript, dan React.">
-  <meta name="keywords" content="Diki Dwi Nugroho, Diki Dwi Nugroho siapa, Frontend Developer, Owner Dutamihijab, Dutamihijab">
+  <meta name="description"
+    content="Diki Dwi Nugroho adalah Frontend Developer dan Owner Dutamihijab. Lulusan SMK Otomotif yang fokus membuat website dengan HTML, CSS, JavaScript, dan React.">
+  <meta name="keywords" content="Diki Dwi Nugroho, Frontend Developer, Owner Dutamihijab, Dutamihijab, Portofolio Web">
   <meta name="author" content="Diki Dwi Nugroho">
   <link rel="canonical" href="https://kay313115.github.io/diki-portofolio/">
-  
- <!-- OG -->
+
+  <!-- Open Graph -->
   <meta property="og:title" content="Diki Dwi Nugroho - Frontend Developer & Owner Dutamihijab">
-  <meta property="og:description" content="Frontend Developer & Owner Dutamihijab. Lulusan SMK Otomotif, fokus di website HTML, CSS, JavaScript, React.">
+  <meta property="og:description"
+    content="Frontend Developer & Owner Dutamihijab. Lulusan SMK Otomotif, fokus di website HTML, CSS, JavaScript, dan React.">
   <meta property="og:image" content="https://kay313115.github.io/diki-portofolio/ddn.jpeg">
   <meta property="og:url" content="https://kay313115.github.io/diki-portofolio/">
-  
-  <!-- SCHEMA: UDAH GUA BENERIN, TINGGAL 1 SCRIPT, GAK DOBEL LAGI -->
+  <meta property="og:type" content="website">
+
+  <!-- Schema Person -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -40,14 +44,19 @@
     ]
   }
   </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <nav>
-    <a class="logo">Portofolio Diki</a>
-    <div class="hamburger" id="hamburger">☰</div>
+  <nav aria-label="Navigasi utama">
+    <a href="#home" class="logo">Portofolio Diki</a>
+    <button type="button" class="hamburger" id="hamburger" aria-label="Buka menu navigasi"
+      aria-expanded="false">☰</button>
     <div class="menu" id="menu">
       <a href="#home" class="active">Beranda</a>
       <a href="#about">Tentang</a>
@@ -58,91 +67,268 @@
     </div>
   </nav>
 
-  <section id="home" class="hero">
-    <div>
-      <p>Halo,</p>
-      <h2>Saya <span id="typing"></span></h2>
-      <p class="desc">Saya Diki Dwi Nugroho, Frontend Developer & Owner Dutamihijab</p>
-      <div class="socials">
-        <a href="https://instagram.com/dikidwin" target="_blank"><i class="fab fa-instagram"></i></a>
-        <a href="https://wa.me/6281585059946" target="_blank"><i class="fab fa-whatsapp"></i></a>
-        <a href="https://tiktok.com/@dutamihijab" target="_blank"><i class="fab fa-tiktok"></i></a>
-        <a href="https://www.linkedin.com/in/dikidwi-nugroho-8939112b4" target="_blank"><i class="fab fa-linkedin"></i></a>
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <span class="status-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          Open to Work &amp; Freelance
+        </span>
+        <p class="greeting">Halo,</p>
+        <h1 class="hero-title">
+          Saya <span id="typing">Diki Dwi Nugroho</span><span class="cursor" aria-hidden="true">|</span>
+        </h1>
+        <p class="desc">Saya Diki Dwi Nugroho, Frontend Developer &amp; Owner Dutamihijab</p>
+        <div class="socials">
+          <a href="https://instagram.com/dikidwin" target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram Diki Dwi Nugroho">
+            <i class="fab fa-instagram" aria-hidden="true"></i>
+          </a>
+          <a href="https://wa.me/6281585059946" target="_blank" rel="noopener noreferrer"
+            aria-label="WhatsApp Diki Dwi Nugroho">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+          </a>
+          <a href="https://tiktok.com/@dutamihijab" target="_blank" rel="noopener noreferrer"
+            aria-label="TikTok Dutamihijab">
+            <i class="fab fa-tiktok" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/dikidwi-nugroho-8939112b4" target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn Diki Dwi Nugroho">
+            <i class="fab fa-linkedin" aria-hidden="true"></i>
+          </a>
+        </div>
+        <a href="#about" class="btn">Tentang Saya</a>
       </div>
-      <button class="btn" onclick="document.querySelector('#about').scrollIntoView({behavior:'smooth'})">Tentang Saya</button>
-    </div>
-    <div class="avatar"><div class="glow"></div><img src="ddn.jpeg" alt="Foto profile Diki Dwi Nugroho" loading="lazy"></div>
-  </section>
+      <div class="avatar">
+        <div class="glow" aria-hidden="true"></div>
+        <img src="ddn.jpeg" alt="Foto profil Diki Dwi Nugroho">
+      </div>
+    </section>
 
-  <section id="about" class="about">
-    <div class="avatar"><div class="glow"></div><div class="glow purple"></div><img src="nugroho.jpeg" alt="foto Diki Dwi Nugroho sedang duduk di kursi dengan santai" loading="lazy"></div>
-    <div>
-      <h2>Tentang <span>Saya</span></h2>
-      <h4>Diki Dwi Nugroho - Frontend Developer</h4>
-      <p>Saya Diki Dwi Nugroho, Frontend Developer dan Owner Dutamihijab (@dutamihijab). Saya lulusan SMK Otomotif yang mulai belajar coding secara otodidak lewat YouTube, kemudian lanjut ikut seminar dan bootcamp buat matengin skill. Saat ini saya fokus bikin website pakai HTML, CSS, dan JavaScript, dengan tampilan yang rapi dan nyaman dibuka di HP maupun laptop. Sekarang saya juga lagi mendalami React biar bisa bikin website yang lebih kompleks dan modern.</p>
-    </div>
-  </section>
+    <section id="about" class="about">
+      <div class="avatar">
+        <div class="glow" aria-hidden="true"></div>
+        <div class="glow purple" aria-hidden="true"></div>
+        <img src="nugroho.jpeg" alt="Foto Diki Dwi Nugroho sedang duduk di kursi" loading="lazy">
+      </div>
+      <div>
+        <h2>Tentang <span>Saya</span></h2>
+        <h3>Diki Dwi Nugroho - Frontend Developer</h3>
+        <p>
+          Saya Diki Dwi Nugroho, Frontend Developer dan Owner Dutamihijab (@dutamihijab).
+          Saya lulusan SMK Otomotif yang mulai belajar coding secara otodidak lewat YouTube,
+          kemudian lanjut mengikuti seminar dan bootcamp untuk mematangkan skill.
+          Saat ini saya fokus membuat website menggunakan HTML, CSS, dan JavaScript dengan tampilan
+          yang rapi dan nyaman dibuka di HP maupun laptop. Sekarang saya juga sedang mendalami React
+          agar dapat membangun website yang lebih kompleks dan modern.
+        </p>
+      </div>
+    </section>
 
-  <section id="services" class="services"><h2>Fokus <span> Saya</span></h2><div class="cards">
-      <div class="card"><i class="fas fa-laptop-code"></i><h4>Halaman Website Sederhana</h4><p>Membuat website portfolio sederhana yang rapih di HP dan laptop.</p><button class="btn-contact" onclick="location.href='#contact'">Hubungi Saya</button></div>
-      <div class="card"><i class="fas fa-code"></i><h4>Dasar Frontend</h4><p>Membuat tampilan website pakai HTML, CSS, dan Javascript dasar.</p><button class="btn-contact" onclick="location.href='#contact'">Hubungi Saya</button></div>
-      <div class="card"><i class="fas fa-robot"></i><h4>AI Assisted Development</h4><p>Menggabungkan logika coding dengan AI untuk membuat website lebih cepat dan efisien</p><button class="btn-contact" onclick="location.href='#contact'">Hubungi Saya</button></div>
-      <div class="card"><i class="fas fa-store"></i><h4>Owner Dutamihijab</h4><p>Owner dari brand Dutamihijab (@dutamihijab), mengelola bisnis hijab sekaligus website dan kontennya.</p><button class="btn-contact" onclick="location.href='#contact'">Hubungi Saya</button></div>
-  </div></section>
+    <section id="services" class="services">
+      <h2>Fokus <span>Saya</span></h2>
+      <div class="cards">
+        <div class="card">
+          <i class="fas fa-laptop-code" aria-hidden="true"></i>
+          <h3>Halaman Website Sederhana</h3>
+          <p>Membuat website portofolio sederhana yang rapi dan responsif di HP maupun laptop.</p>
+          <a href="#contact" class="btn-contact">Hubungi Saya</a>
+        </div>
+        <div class="card">
+          <i class="fas fa-code" aria-hidden="true"></i>
+          <h3>Dasar Frontend</h3>
+          <p>Membangun tampilan website menggunakan HTML, CSS, dan JavaScript dasar.</p>
+          <a href="#contact" class="btn-contact">Hubungi Saya</a>
+        </div>
+        <div class="card">
+          <i class="fas fa-robot" aria-hidden="true"></i>
+          <h3>AI Assisted Development</h3>
+          <p>Menggabungkan logika coding dengan AI untuk membuat website lebih cepat dan efisien.</p>
+          <a href="#contact" class="btn-contact">Hubungi Saya</a>
+        </div>
+        <div class="card">
+          <i class="fas fa-store" aria-hidden="true"></i>
+          <h3>Owner Dutamihijab</h3>
+          <p>Owner dari brand Dutamihijab (@dutamihijab), mengelola bisnis hijab sekaligus website dan kontennya.</p>
+          <a href="#contact" class="btn-contact">Hubungi Saya</a>
+        </div>
+      </div>
+    </section>
 
-  <section id="skills" class="skills"><h2>Keahlian <span>Saya</span></h2><div class="skill-wrap"><div class="tech">
-        <div class="bar-box"><div class="bar-label"><span><i class="fab fa-html5"></i> HTML</span><span>Basic</span></div><div class="line"><div class="fill" style="width:55%"></div></div></div>
-        <div class="bar-box"><div class="bar-label"><span><i class="fab fa-css3-alt"></i> CSS</span><span>Basic</span></div><div class="line"><div class="fill" style="width:55%"></div></div></div>
-        <div class="bar-box"><div class="bar-label"><span><i class="fab fa-js"></i> Javascript</span><span>Beginner</span></div><div class="line"><div class="fill" style="width:47%"></div></div></div>
-        <div class="bar-box"><div class="bar-label"><span><i class="fas fa-robot"></i>AI Assisted</span><span>Intermediate</span></div><div class="line"><div class="fill" style="width:53%"></div></div></div>
-        <div class="bar-box"><div class="bar-label"><span><i class="fas fa-fire"></i> Semangat Belajar</span><span>100%</span></div><div class="line"><div class="fill" style="width:100%"></div></div></div>
-  </div><div class="pro"><div class="circles">
-          <div class="circle-wrap"><div class="circle"><span>90%</span></div><p>Penasaran</p></div>
-          <div class="circle-wrap"><div class="circle"><span>85%</span></div><p>Jujur</p></div>
-          <div class="circle-wrap"><div class="circle"><span>80%</span></div><p>Cepat Belajar</p></div>
-          <div class="circle-wrap"><div class="circle"><span>85%</span></div><p>Kerja Tim</p></div>
-  </div></div></div></section>
+    <section id="skills" class="skills">
+      <h2>Keahlian <span>Saya</span></h2>
+      <div class="skill-wrap">
+        <div class="tech">
+          <div class="bar-box">
+            <div class="bar-label">
+              <span><i class="fab fa-html5" aria-hidden="true"></i> HTML</span>
+              <span>Basic</span>
+            </div>
+            <div class="line">
+              <div class="fill" style="width: 55%"></div>
+            </div>
+          </div>
+          <div class="bar-box">
+            <div class="bar-label">
+              <span><i class="fab fa-css3-alt" aria-hidden="true"></i> CSS</span>
+              <span>Basic</span>
+            </div>
+            <div class="line">
+              <div class="fill" style="width: 55%"></div>
+            </div>
+          </div>
+          <div class="bar-box">
+            <div class="bar-label">
+              <span><i class="fab fa-js" aria-hidden="true"></i> JavaScript</span>
+              <span>Beginner</span>
+            </div>
+            <div class="line">
+              <div class="fill" style="width: 47%"></div>
+            </div>
+          </div>
+          <div class="bar-box">
+            <div class="bar-label">
+              <span><i class="fas fa-robot" aria-hidden="true"></i> AI Assisted</span>
+              <span>Intermediate</span>
+            </div>
+            <div class="line">
+              <div class="fill" style="width: 70%"></div>
+            </div>
+          </div>
+          <div class="bar-box">
+            <div class="bar-label">
+              <span><i class="fas fa-fire" aria-hidden="true"></i> Semangat Belajar</span>
+              <span>100%</span>
+            </div>
+            <div class="line">
+              <div class="fill" style="width: 100%"></div>
+            </div>
+          </div>
+        </div>
 
-  <section id="project" class="project">
-    <h2>Proyek <span>saya</span></h2>
-    <div class="p-grid">
-     <div class="p-card" onclick="window.open('https://kay313115.github.io/Kota-Surakarta/')">
-       <img src="375.jpeg" alt="Web profil kota surakarta" loading="lazy">
-       <div class="p-info">
-         <h4>Web profil kota surakarta</h4>
-         <p>Ngebahas sejarah, wisata Keraton, sampai kuliner Solo<br>*Klik untuk lihat</p>
-       </div>
-     </div>
-     <div class="p-card" onclick="window.open('https://web-kita.my.id')">
-       <img src="123.jpeg" alt="Absensi Teluk Pucung" loading="lazy">
-       <div class="p-info">
-         <h4>Tampilan Absensi Sederhana</h4>
-         <p>Proyek absensi buat Muda-Mudi Teluk Pucung <br>* Klik untuk lihat</p>
-       </div>
-     </div>
-     <div class="p-card" onclick="window.open('https://kay313115.github.io/Landing_Page-Kota_surakarta/')">
-       <img src="346.jpeg" alt="landing page" loading="lazy">
-       <div class="p-info">
-         <h4>Tampilan landing page</h4>
-         <p>Klik untuk lihat</p>
-       </div>
-     </div>
-      <div class="p-card" onclick="window.open('https://alvin-motor.netlify.app/')">
-       <img src="alvin.png" alt="landing page" loading="lazy">
-       <div class="p-info">
-         <h4>Tampilan landing page</h4>
-         <p>Klik untuk lihat</p>
-       </div>
-     </div>
-    </div>
-  </section>
+        <div class="pro">
+          <div class="circles">
+            <div class="circle-wrap">
+              <div class="circle" style="--p: 90"><span>90%</span></div>
+              <p>Penasaran</p>
+            </div>
+            <div class="circle-wrap">
+              <div class="circle" style="--p: 85"><span>85%</span></div>
+              <p>Jujur</p>
+            </div>
+            <div class="circle-wrap">
+              <div class="circle" style="--p: 80"><span>80%</span></div>
+              <p>Cepat Belajar</p>
+            </div>
+            <div class="circle-wrap">
+              <div class="circle" style="--p: 85"><span>85%</span></div>
+              <p>Kerja Tim</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <section id="contact" class="contact">
-    <div><h2>Hubungi <span>Saya</span></h2><p>Ayo bikin sesuatu bareng</p><p class="small">📧 dwidiki068@gmail.com<br>📱 0815-8505-9946</p></div>
-    <form id="form"><input type="text" name="name" placeholder="Nama" required><input type="email" name="email" placeholder="Email" required><input type="text" name="subject" placeholder="Judul"><textarea name="message" placeholder="Tulis Pesan"></textarea><button type="submit" class="btn full">Kirim</button></form>
-  </section>
+    <section id="project" class="project">
+      <h2>Proyek <span>Saya</span></h2>
+      <div class="p-grid">
+        <a class="p-card" href="https://kay313115.github.io/Kota-Surakarta/" target="_blank" rel="noopener noreferrer">
+          <div class="p-thumb">
+            <img src="375.jpeg" alt="Tampilan Web Profil Kota Surakarta" loading="lazy">
+          </div>
+          <div class="p-info">
+            <h3>Web Profil Kota Surakarta</h3>
+            <p>Membahas sejarah, wisata Keraton, hingga kuliner khas Solo.</p>
+            <span class="p-link">Lihat Proyek <i class="fas fa-arrow-up-right-from-square"
+                aria-hidden="true"></i></span>
+          </div>
+        </a>
 
-  <footer>dibuat oleh &#169; Diki Dwi Nugroho</footer>
+        <a class="p-card" href="https://web-kita.my.id" target="_blank" rel="noopener noreferrer">
+          <div class="p-thumb">
+            <img src="123.jpeg" alt="Tampilan Web Absensi Muda-Mudi Teluk Pucung" loading="lazy">
+          </div>
+          <div class="p-info">
+            <h3>Tampilan Absensi Sederhana</h3>
+            <p>Proyek aplikasi absensi sederhana untuk Muda-Mudi Teluk Pucung.</p>
+            <span class="p-link">Lihat Proyek <i class="fas fa-arrow-up-right-from-square"
+                aria-hidden="true"></i></span>
+          </div>
+        </a>
+
+        <a class="p-card" href="https://kay313115.github.io/Landing_Page-Kota_surakarta/" target="_blank"
+          rel="noopener noreferrer">
+          <div class="p-thumb">
+            <img src="346.jpeg" alt="Tampilan Landing Page Kota Surakarta" loading="lazy">
+          </div>
+          <div class="p-info">
+            <h3>Landing Page Kota Surakarta</h3>
+            <p>Landing page bertema Kota Surakarta dengan tampilan modern dan responsif.</p>
+            <span class="p-link">Lihat Proyek <i class="fas fa-arrow-up-right-from-square"
+                aria-hidden="true"></i></span>
+          </div>
+        </a>
+
+        <a class="p-card" href="https://alvin-motor.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="p-thumb">
+            <img src="alvin.png" alt="Tampilan Landing Page Alvin Motor" loading="lazy">
+          </div>
+          <div class="p-info">
+            <h3>Landing Page Alvin Motor</h3>
+            <p>Website landing page untuk menampilkan profil dan layanan Alvin Motor.</p>
+            <span class="p-link">Lihat Proyek <i class="fas fa-arrow-up-right-from-square"
+                aria-hidden="true"></i></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="contact-info">
+        <h2>Hubungi <span>Saya</span></h2>
+        <p class="contact-lead">Ayo buat sesuatu bersama.</p>
+        <div class="contact-links">
+          <div class="email-row">
+            <a href="mailto:dwidiki068@gmail.com">
+              <i class="fas fa-envelope" aria-hidden="true"></i> dwidiki068@gmail.com
+            </a>
+            <button type="button" class="copy-btn" id="copy-email" data-email="dwidiki068@gmail.com"
+              aria-label="Salin alamat email">
+              <i class="far fa-copy" aria-hidden="true"></i> <span>Salin</span>
+            </button>
+          </div>
+          <a href="tel:+6281585059946">
+            <i class="fas fa-phone" aria-hidden="true"></i> 0815-8505-9946
+          </a>
+        </div>
+      </div>
+
+      <form id="form" novalidate>
+        <label class="sr-only" for="name">Nama</label>
+        <input id="name" type="text" name="name" placeholder="Nama" required>
+
+        <label class="sr-only" for="email">Email</label>
+        <input id="email" type="email" name="email" placeholder="Email" required>
+
+        <label class="sr-only" for="subject">Judul</label>
+        <input id="subject" type="text" name="subject" placeholder="Judul" required>
+
+        <label class="sr-only" for="message">Tulis Pesan</label>
+        <textarea id="message" name="message" placeholder="Tulis Pesan" required></textarea>
+
+        <button type="submit" class="btn full">Kirim via WhatsApp</button>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Kembali ke atas">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <footer>Dibuat oleh &copy; <span id="year">2026</span> Diki Dwi Nugroho</footer>
   <script src="script.js"></script>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
 </body>
+
 </html>
